@@ -1,3 +1,5 @@
+#python is an interpreted language 
+
 #can print both char and num
 print('Fahim');
 print(5);
