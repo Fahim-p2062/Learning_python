@@ -16,6 +16,8 @@ fruits=["Apple","Orange","Mango"]
 #Heterogeneous --> In an object multiple types of data can be stored 
 data=[12,"Fahim",5.5,True,print(5)]
 
+# creating lists with repeated elements 
+num = [2]*5 # it will print 2 for 5 times 
 
 
 numbers=[5,2,9,10,20,24,45]
@@ -31,6 +33,11 @@ pooped_item= numbers.pop(3) # removes the data and stores the element from index
 index=numbers.index(5) # find the value of the index
 count_5= numbers.count(5) #counts occurences of 5
 print(numbers)
+
+numbers.pop() # pop element from the last element if no index specified , work like stack 
+del numbers[1] # deletes an element at a specified index 
+
+
 
 
 #problem set
